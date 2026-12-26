@@ -15,7 +15,7 @@
     <link rel="icon" href="./favicon-32.png?v=se1" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=se1">
     <link rel="preload" as="image" href="./images/about-me-pic2.png">
-    <link rel="stylesheet" href="style.css?v=photo1">
+    <link rel="stylesheet" href="style.css?v=creative2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
@@ -32,6 +32,7 @@
     <div class="page-loader" id="pageLoader" aria-hidden="true">
         <div class="page-loader-mark"></div>
     </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
     <!-- القائمة العلوية -->
     <nav class="navbar">
         <div class="container nav-container">
@@ -60,11 +61,16 @@
 
     <!-- القسم الرئيسي -->
     <section id="home" class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
         <div class="container">
             <div class="hero-content" data-aos="fade-up">
-                <div class="profile-image" data-aos="zoom-in" data-aos-delay="200">
-                    <img src="./images/about-me-pic2.png" width="1536" height="2048" alt="صورة شخصية" data-ar-alt="صورة شخصية" data-en-alt="Profile photo" fetchpriority="high" decoding="async">
-                    <div class="profile-background"></div>
+                <div class="profile-wrap" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="profile-orbit" aria-hidden="true"></div>
+                    <div class="profile-image">
+                        <img src="./images/about-me-pic2.png" width="1536" height="2048" alt="صورة شخصية" data-ar-alt="صورة شخصية" data-en-alt="Profile photo" fetchpriority="high" decoding="async">
+                        <div class="profile-background"></div>
+                    </div>
                 </div>
                 <h1 data-aos="fade-up" data-aos-delay="400" data-ar="مرحباً بكم في عالمي البرمجي" data-en="Welcome to my software world">مرحباً بكم في عالمي البرمجي</h1>
                 <div class="animated-text" data-aos="fade-up" data-aos-delay="600">
@@ -431,9 +437,14 @@
 
     <footer>
         <div class="container">
+            <p class="footer-name" data-ar="علي العبسي" data-en="Ali Alabsi">علي العبسي</p>
             <p data-ar="جميع الحقوق محفوظة © 2023" data-en="All rights reserved © 2023">جميع الحقوق محفوظة © 2023</p>
         </div>
     </footer>
+
+    <button type="button" class="to-top" aria-label="العودة للأعلى" data-ar-label="العودة للأعلى" data-en-label="Back to top">
+        <i class="fas fa-chevron-up" aria-hidden="true"></i>
+    </button>
 
   
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
@@ -443,7 +454,7 @@
             once: true
         });
     </script>
-    <script src="script.js?v=resp1"></script>
+    <script src="script.js?v=creative1"></script>
     <script>
         (function initPortfolioLanguage() {
             const langButtons = document.querySelectorAll('.lang-btn');

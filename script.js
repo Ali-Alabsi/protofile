@@ -59,6 +59,36 @@ function updateNavbarTheme() {
 
 window.addEventListener('scroll', updateNavbarTheme);
 
+const progressBar = document.querySelector('.scroll-progress span');
+const toTopBtn = document.querySelector('.to-top');
+const sectionIds = ['home', 'about', 'skills', 'projects', 'contact'];
+
+function updateScrollChrome() {
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+    if (progressBar) progressBar.style.width = progress + '%';
+    if (toTopBtn) toTopBtn.classList.toggle('is-visible', window.scrollY > 420);
+
+    const marker = window.scrollY + (document.querySelector('.navbar')?.offsetHeight || 0) + 40;
+    let current = 'home';
+    sectionIds.forEach((id) => {
+        const section = document.getElementById(id);
+        if (section && section.offsetTop <= marker) current = id;
+    });
+    document.querySelectorAll('.nav-links a').forEach((link) => {
+        link.classList.toggle('is-active', link.getAttribute('href') === '#' + current);
+    });
+}
+
+window.addEventListener('scroll', updateScrollChrome);
+window.addEventListener('resize', updateScrollChrome);
+
+if (toTopBtn) {
+    toTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+}
+
 const textElement = document.querySelector('.typing-text');
 let typingTimer = null;
 
@@ -153,4 +183,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
     watchMediaFrames();
     initPageLoader();
+    updateScrollChrome();
 });
