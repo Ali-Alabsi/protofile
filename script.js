@@ -2,10 +2,12 @@
 const burger = document.querySelector('.burger');
 const nav = document.querySelector('.nav-links');
 
-burger.addEventListener('click', () => {
-    nav.classList.toggle('nav-active');
-    burger.classList.toggle('toggle');
-});
+if (burger && nav) {
+    burger.addEventListener('click', () => {
+        nav.classList.toggle('nav-active');
+        burger.classList.toggle('toggle');
+    });
+}
 
 // Smooth Scrolling
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -22,7 +24,7 @@ const form = document.querySelector('form');
 form.addEventListener('submit', (e) => {
     e.preventDefault();
     // Add your form submission logic here
-    alert('تم إرسال الرسالة بنجاح!');
+    alert(document.documentElement.lang === 'en' ? 'Message sent successfully!' : 'تم إرسال الرسالة بنجاح!');
     form.reset();
 });
 
@@ -101,33 +103,33 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// Service cards hover effect
-document.querySelectorAll('.service-card').forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-
-        card.style.setProperty('--x', `${x}px`);
-        card.style.setProperty('--y', `${y}px`);
-    });
-});
-
 // Typing animation for hero text
 const textElement = document.querySelector('.typing-text');
-const text = textElement.textContent;
-textElement.textContent = '';
-let i = 0;
+let typingTimer = null;
 
-function typeWriter() {
-    if (i < text.length) {
-        textElement.textContent += text.charAt(i);
-        i++;
-        setTimeout(typeWriter, 100);
+function restartTyping(nextText) {
+    if (!textElement) return;
+    if (typingTimer) {
+        clearTimeout(typingTimer);
+        typingTimer = null;
     }
+    const text = nextText || textElement.textContent;
+    textElement.textContent = '';
+    let i = 0;
+
+    function typeWriter() {
+        if (i < text.length) {
+            textElement.textContent += text.charAt(i);
+            i++;
+            typingTimer = setTimeout(typeWriter, 100);
+        }
+    }
+
+    typeWriter();
 }
 
-typeWriter();
+window.restartTyping = restartTyping;
+restartTyping(textElement ? textElement.textContent : '');
 
 // Theme Switcher
 document.addEventListener('DOMContentLoaded', () => {

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>البروفايل الشخصي | مهندس برمجيات</title>
+    <title data-ar="البروفايل الشخصي | مهندس برمجيات" data-en="Personal Portfolio | Software Engineer">البروفايل الشخصي | مهندس برمجيات</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -13,16 +13,22 @@
     <!-- القائمة العلوية -->
     <nav class="navbar">
         <div class="container nav-container">
-            <div class="logo">مهندس برمجيات </div>
+            <div class="logo" data-ar="مهندس برمجيات" data-en="Software Engineer">مهندس برمجيات</div>
             <ul class="nav-links">
-                <li><a href="#home">الرئيسية</a></li>
-                <li><a href="#about">عني</a></li>
-                <li><a href="#skills">المهارات</a></li>
-                <li><a href="#projects">المشاريع</a></li>
-                <li><a href="#contact">اتصل بي</a></li>
+                <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="#about" data-ar="عني" data-en="About">عني</a></li>
+                <li><a href="#skills" data-ar="المهارات" data-en="Skills">المهارات</a></li>
+                <li><a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a></li>
+                <li><a href="#contact" data-ar="اتصل بي" data-en="Contact">اتصل بي</a></li>
             </ul>
-            <div class="theme-toggle">
-                <i class="fas fa-moon"></i>
+            <div class="nav-actions">
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" class="lang-btn active" data-lang="ar">العربية</button>
+                    <button type="button" class="lang-btn" data-lang="en">English</button>
+                </div>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
             </div>
         </div>
     </nav>
@@ -32,12 +38,12 @@
         <div class="container">
             <div class="hero-content" data-aos="fade-up">
                 <div class="profile-image" data-aos="zoom-in" data-aos-delay="200">
-                    <img src="./images/about-me-pic2.png" alt="صورة شخصية">
+                    <img src="./images/about-me-pic2.png" alt="صورة شخصية" data-ar-alt="صورة شخصية" data-en-alt="Profile photo">
                     <div class="profile-background"></div>
                 </div>
-                <h1 data-aos="fade-up" data-aos-delay="400">مرحباً بكم في عالمي البرمجي</h1>
+                <h1 data-aos="fade-up" data-aos-delay="400" data-ar="مرحباً بكم في عالمي البرمجي" data-en="Welcome to my software world">مرحباً بكم في عالمي البرمجي</h1>
                 <div class="animated-text" data-aos="fade-up" data-aos-delay="600">
-                    <p class="typing-text">مطور برمجيات | مطور تطبيقات | مصمم مواقع | خبير تقني</p>
+                    <p class="typing-text" data-ar="مطور برمجيات | مطور تطبيقات | مصمم مواقع | خبير تقني" data-en="Software Developer | App Developer | Web Designer | Technical Expert">مطور برمجيات | مطور تطبيقات | مصمم مواقع | خبير تقني</p>
                 </div>
                 <div class="social-links" data-aos="fade-up" data-aos-delay="800">
                     <a href="https://www.facebook.com/eng.ali300?mibextid=JRoKGi" class="hover-effect" target="_blank"><i class="fab fa-facebook"></i></a>
@@ -47,7 +53,7 @@
                 </div>
                 <div class="scroll-down" data-aos="fade-up" data-aos-delay="1000">
                     <a href="#about" class="discover-btn">
-                        <span class="discover-text">اكتشف المزيد</span>
+                        <span class="discover-text" data-ar="اكتشف المزيد" data-en="Discover More">اكتشف المزيد</span>
                         <i class="fas fa-chevron-down bounce"></i>
                     </a>
                 </div>
@@ -58,38 +64,43 @@
     <!-- قسم من أنا -->
     <section id="about" class="about">
         <div class="container">
-            <h2 data-aos="fade-up">نبذة عني</h2>
+            <h2 data-aos="fade-up" data-ar="نبذة عني" data-en="About Me">نبذة عني</h2>
             <div class="about-content">
                 <div class="about-text" data-aos="fade-up" data-aos-delay="200">
                     <div class="section-title">
-                        <span class="subtitle">من أنا؟</span>
-                        <h3 class="title">مهندس برمجيات متخصص في تطوير تطبيقات الموبايل والويب</h3>
+                        <span class="subtitle" data-ar="من أنا؟" data-en="Who am I?">من أنا؟</span>
+                        <h3 class="title" data-ar="مهندس برمجيات | Software Engineer" data-en="Software Engineer">مهندس برمجيات | Software Engineer</h3>
+                        <p class="about-tagline" data-ar="أبني حلولاً برمجية متكاملة، وأربط بين التكنولوجيا والأنظمة المالية." data-en="I build complete software solutions and connect technology with financial systems.">أبني حلولاً برمجية متكاملة، وأربط بين التكنولوجيا والأنظمة المالية.</p>
                     </div>
                     <div class="about-description" data-aos="fade-up" data-aos-delay="400">
-                        <p>مرحباً، أنا علي البسي، مطور برمجيات بخبرة تزيد عن عامين في مجال تطوير التطبيقات. متخصص في تطوير تطبيقات Flutter وتصميم واجهات المستخدم. حاصل على شهادة في هندسة البرمجيات وشغوف بالتقنيات الحديثة.</p>
+                        <p data-ar="مرحباً، أنا علي العبسي، مهندس برمجيات متخصص في تطوير تطبيقات الموبايل والويب، وتطوير BackEnd وتكامل الأنظمة. أمتلك خبرة تزيد عن 4 سنوات في مجال تطوير البرمجيات، عملت خلالها على تصميم وتطوير العديد من المشاريع والحلول التقنية باستخدام تقنيات وأطر عمل متنوعة." data-en="Hello, I am Ali Alabsi, a Software Engineer specializing in mobile and web application development, BackEnd development, and systems integration. I have more than 4 years of experience in software development, during which I designed and developed many projects and technical solutions using a variety of technologies and frameworks.">مرحباً، أنا علي العبسي، مهندس برمجيات متخصص في تطوير تطبيقات الموبايل والويب، وتطوير BackEnd وتكامل الأنظمة. أمتلك خبرة تزيد عن 4 سنوات في مجال تطوير البرمجيات، عملت خلالها على تصميم وتطوير العديد من المشاريع والحلول التقنية باستخدام تقنيات وأطر عمل متنوعة.</p>
+                        <p data-ar="أهتم ببناء أنظمة موثوقة وآمنة وقابلة للتوسع والصيانة، مع التركيز على جودة الكود، الأداء، وتجربة المستخدم. كما أمتلك اهتماماً وخبرة عملية في مجال FinTech والأنظمة المصرفية، وتكامل الخدمات والأنظمة المالية، إلى جانب البنية التحتية وDevOps والتقنيات الحديثة." data-en="I focus on building reliable, secure, scalable, and maintainable systems, with attention to code quality, performance, and user experience. I also have interest and practical experience in FinTech and banking systems, financial services and systems integration, as well as infrastructure, DevOps, and modern technologies.">أهتم ببناء أنظمة موثوقة وآمنة وقابلة للتوسع والصيانة، مع التركيز على جودة الكود، الأداء، وتجربة المستخدم. كما أمتلك اهتماماً وخبرة عملية في مجال FinTech والأنظمة المصرفية، وتكامل الخدمات والأنظمة المالية، إلى جانب البنية التحتية وDevOps والتقنيات الحديثة.</p>
                     </div>
-                    <div class="skills-container" data-aos="fade-up" data-aos-delay="600">
-                        <h4>مجالات التخصص:</h4>
+                    <div class="about-specialties" data-aos="fade-up" data-aos-delay="600">
+                        <h4 data-ar="مجالات التخصص" data-en="Areas of Expertise">مجالات التخصص</h4>
                         <ul class="about-list">
-                            <li><i class="fas fa-check-circle"></i> تطوير تطبيقات موبايل عالية الأداء</li>
-                            <li><i class="fas fa-check-circle"></i> تصميم واجهات مستخدم سهلة الاستخدام</li>
-                            <li><i class="fas fa-check-circle"></i> بناء حلول برمجية متكاملة</li>
-                            <li><i class="fas fa-check-circle"></i> تطبيق أفضل ممارسات البرمجة</li>
+                            <li><i class="fas fa-mobile-screen-button"></i> <span data-ar="تطوير تطبيقات الموبايل باستخدام Flutter &amp; Dart." data-en="Mobile application development using Flutter &amp; Dart.">تطوير تطبيقات الموبايل باستخدام Flutter &amp; Dart.</span></li>
+                            <li><i class="fas fa-server"></i> <span data-ar="تطوير BackEnd وبناء RESTful APIs." data-en="BackEnd development and building RESTful APIs.">تطوير BackEnd وبناء RESTful APIs.</span></li>
+                            <li><i class="fas fa-layer-group"></i> <span data-ar="هندسة البرمجيات وتصميم الأنظمة باستخدام Clean Architecture." data-en="Software engineering and systems design using Clean Architecture.">هندسة البرمجيات وتصميم الأنظمة باستخدام Clean Architecture.</span></li>
+                            <li><i class="fas fa-building-columns"></i> <span data-ar="تكامل الأنظمة والخدمات المصرفية (FinTech)." data-en="Banking systems and services integration (FinTech).">تكامل الأنظمة والخدمات المصرفية (FinTech).</span></li>
+                            <li><i class="fas fa-database"></i> <span data-ar="قواعد البيانات وتصميم وإدارة البيانات." data-en="Databases, data design, and data management.">قواعد البيانات وتصميم وإدارة البيانات.</span></li>
+                            <li><i class="fas fa-network-wired"></i> <span data-ar="Infrastructure وDevOps ونشر الأنظمة." data-en="Infrastructure, DevOps, and systems deployment.">Infrastructure وDevOps ونشر الأنظمة.</span></li>
+                            <li><i class="fas fa-shield-halved"></i> <span data-ar="أمن التطبيقات وتطوير حلول برمجية آمنة." data-en="Application security and secure software development.">أمن التطبيقات وتطوير حلول برمجية آمنة.</span></li>
+                            <li><i class="fas fa-robot"></i> <span data-ar="توظيف تقنيات الذكاء الاصطناعي في تطوير البرمجيات." data-en="Using AI technologies in software development.">توظيف تقنيات الذكاء الاصطناعي في تطوير البرمجيات.</span></li>
                         </ul>
                     </div>
-                    <div class="experience-stats" data-aos="fade-up" data-aos-delay="800">
-                        <div class="stat" data-aos="zoom-in" data-aos-delay="900">
-                            <span class="number counter">2+</span>
-                            <span class="label">سنوات خبرة</span>
+                    <div class="about-numbers" data-aos="fade-up" data-aos-delay="800">
+                        <h4 data-ar="بالأرقام" data-en="By the Numbers">بالأرقام</h4>
+                        <div class="experience-stats">
+                            <div class="stat" data-aos="zoom-in" data-aos-delay="900">
+                                <span class="number">4+</span>
+                                <span class="label" data-ar="سنوات من الخبرة في تطوير البرمجيات" data-en="Years of experience in software development">سنوات من الخبرة في تطوير البرمجيات</span>
+                            </div>
+                            <div class="stat" data-aos="zoom-in" data-aos-delay="1000">
+                                <span class="number">Many</span>
+                                <span class="label" data-ar="مشاريع وحلول برمجية تم العمل عليها" data-en="Software projects and solutions worked on">مشاريع وحلول برمجية تم العمل عليها</span>
+                            </div>
                         </div>
-                        <div class="stat" data-aos="zoom-in" data-aos-delay="1000">
-                            <span class="number counter">10+</span>
-                            <span class="label">مشروع مكتمل</span>
-                        </div>
-                        <!-- <div class="stat" data-aos="zoom-in" data-aos-delay="1100">
-                            <span class="number counter">10+</span>
-                            <span class="label">عميل سعيد</span>
-                        </div> -->
                     </div>
                 </div>
             </div>
@@ -98,485 +109,245 @@
     <!-- قسم المهارات -->
     <section id="skills" class="skills">
         <div class="container">
-            <h2 data-aos="fade-up">المهارات والخبرات</h2>
-            <div class="skills-container">
-                <div class="skills-category" data-aos="fade-right">
-                    <h3><i class="fas fa-user-tie"></i> المهارات الشخصية</h3>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <span class="skill-name">العمل بروح الفريق</span>
-                            <div class="progress" data-progress="95">
-                                <div class="progress-text">95%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">التفاعل والانجاز</span>
-                            <div class="progress" data-progress="90">
-                                <div class="progress-text">90%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">إدارة المشاريع</span>
-                            <div class="progress" data-progress="85">
-                                <div class="progress-text">85%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">القيادة وإدارة الفريق</span>
-                            <div class="progress" data-progress="87">
-                                <div class="progress-text">87%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">التفكير التحليلي</span>
-                            <div class="progress" data-progress="89">
-                                <div class="progress-text">89%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">التعلم السريع</span>
-                            <div class="progress" data-progress="94">
-                                <div class="progress-text">94%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">إدارة الوقت</span>
-                            <div class="progress" data-progress="91">
-                                <div class="progress-text">91%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">التفكير الإبداعي</span>
-                            <div class="progress" data-progress="88">
-                                <div class="progress-text">88%</div>
-                            </div>
-                        </div>
+            <h2 data-aos="fade-up" data-ar="المهارات والخبرات" data-en="Skills &amp; Expertise">المهارات والخبرات</h2>
+
+            <div class="skills-groups">
+                <div class="skills-group is-core" data-aos="fade-up">
+                    <h3 class="skills-group-title">
+                        <i class="fas fa-code"></i>
+                        <span dir="ltr">Software Development</span>
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" dir="ltr">Flutter &amp; Dart</span>
+                        <span class="skill-tag" dir="ltr">C# &amp; ASP.NET Core</span>
+                        <span class="skill-tag" dir="ltr">BackEnd Development</span>
+                        <span class="skill-tag" dir="ltr">RESTful APIs</span>
+                        <span class="skill-tag" dir="ltr">Clean Architecture</span>
+                        <span class="skill-tag" dir="ltr">Cubit &amp; BLoC</span>
+                        <span class="skill-tag" dir="ltr">Laravel &amp; PHP</span>
+                        <span class="skill-tag" dir="ltr">Git &amp; GitLab</span>
                     </div>
                 </div>
-                <div class="skills-category" data-aos="fade-left">
-                    <h3><i class="fas fa-code"></i> المهارات التقنية</h3>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <span class="skill-name">Flutter & Dart</span>
-                            <div class="progress" data-progress="93">
-                                <div class="progress-text">93%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">Laravel & PHP</span>
-                            <div class="progress" data-progress="85">
-                                <div class="progress-text">85%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">SQL & Firebase</span>
-                            <div class="progress" data-progress="90">
-                                <div class="progress-text">90%</div>
-                            </div>
-                        </div>
-                         <div class="skill-bar">
-                            <span class="skill-name">C# & ASP</span>
-                            <div class="progress" data-progress="88">
-                                <div class="progress-text">88%</div>
-                            </div>
-                        </div>
-                         <div class="skill-bar">
-                            <span class="skill-name">HTML & CSS</span>
-                            <div class="progress" data-progress="88">
-                                <div class="progress-text">88%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">React & Next.js</span>
-                            <div class="progress" data-progress="88">
-                                <div class="progress-text">88%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">Docker & DevOps</span>
-                            <div class="progress" data-progress="84">
-                                <div class="progress-text">84%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">UI/UX Design</span>
-                            <div class="progress" data-progress="86">
-                                <div class="progress-text">86%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">AWS Cloud Services</span>
-                            <div class="progress" data-progress="83">
-                                <div class="progress-text">83%</div>
-                            </div>
-                        </div>
-                        <div class="skill-bar">
-                            <span class="skill-name">Python & Flask</span>
-                            <div class="progress" data-progress="87">
-                                <div class="progress-text">87%</div>
-                            </div>
-                        </div>
+
+                <div class="skills-group" data-aos="fade-up" data-aos-delay="80">
+                    <h3 class="skills-group-title">
+                        <i class="fas fa-database"></i>
+                        <span dir="ltr">Database &amp; Integration</span>
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" dir="ltr">Oracle Database</span>
+                        <span class="skill-tag" dir="ltr">SQL Server</span>
+                        <span class="skill-tag" dir="ltr">MySQL</span>
+                        <span class="skill-tag" dir="ltr">MongoDB</span>
+                        <span class="skill-tag" dir="ltr">Firebase</span>
+                        <span class="skill-tag" dir="ltr">Database Design</span>
+                        <span class="skill-tag" dir="ltr">Database Integration</span>
+                        <span class="skill-tag" dir="ltr">WCF &amp; Enterprise Service Bus (ESB)</span>
+                    </div>
+                </div>
+
+                <div class="skills-group" data-aos="fade-up">
+                    <h3 class="skills-group-title">
+                        <i class="fas fa-robot"></i>
+                        <span dir="ltr">AI &amp; AI-Assisted Development</span>
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" dir="ltr">AI-Assisted Software Development</span>
+                        <span class="skill-tag" dir="ltr">Prompt Engineering</span>
+                        <span class="skill-tag" dir="ltr">AI API Integration</span>
+                        <span class="skill-tag" dir="ltr">Generative AI</span>
+                        <span class="skill-tag" dir="ltr">Large Language Models (LLMs)</span>
+                        <span class="skill-tag" dir="ltr">AI-Powered Application Development</span>
+                        <span class="skill-tag" dir="ltr">AI-Assisted Code Generation</span>
+                    </div>
+                </div>
+
+                <div class="skills-group" data-aos="fade-up" data-aos-delay="80">
+                    <h3 class="skills-group-title">
+                        <i class="fas fa-server"></i>
+                        <span dir="ltr">Infrastructure &amp; DevOps</span>
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" dir="ltr">Linux &amp; Windows Server</span>
+                        <span class="skill-tag" dir="ltr">Networking</span>
+                        <span class="skill-tag" dir="ltr">Docker</span>
+                        <span class="skill-tag" dir="ltr">Kubernetes &amp; RKE2</span>
+                        <span class="skill-tag" dir="ltr">Nginx</span>
+                        <span class="skill-tag" dir="ltr">Kong Gateway</span>
+                        <span class="skill-tag" dir="ltr">Envoy Proxy</span>
+                        <span class="skill-tag" dir="ltr">Keycloak</span>
+                        <span class="skill-tag" dir="ltr">Consul</span>
+                        <span class="skill-tag" dir="ltr">Harbor</span>
+                        <span class="skill-tag" dir="ltr">Sentry</span>
+                        <span class="skill-tag" dir="ltr">CI/CD</span>
+                    </div>
+                </div>
+
+                <div class="skills-group is-core" data-aos="fade-up">
+                    <h3 class="skills-group-title">
+                        <i class="fas fa-building-columns"></i>
+                        <span dir="ltr">FinTech &amp; Banking Systems</span>
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" dir="ltr">Financial Technology (FinTech)</span>
+                        <span class="skill-tag" dir="ltr">Banking Systems Integration</span>
+                        <span class="skill-tag" dir="ltr">SWIFT &amp; Alliance Access</span>
+                        <span class="skill-tag" dir="ltr">ISO 20022</span>
+                        <span class="skill-tag" dir="ltr">Financial Messaging</span>
+                        <span class="skill-tag" dir="ltr">pacs.008 / pacs.009 / pacs.002</span>
+                        <span class="skill-tag" dir="ltr">Transaction Processing</span>
+                        <span class="skill-tag" dir="ltr">SafeWatch</span>
+                        <span class="skill-tag" dir="ltr">Oracle &amp; SQL Server Integration</span>
+                    </div>
+                </div>
+
+                <div class="skills-group" data-aos="fade-up" data-aos-delay="80">
+                    <h3 class="skills-group-title">
+                        <i class="fas fa-user-tie"></i>
+                        <span data-ar="المهارات الشخصية" data-en="Soft Skills">المهارات الشخصية</span>
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-ar="التفكير التحليلي" data-en="Analytical Thinking">التفكير التحليلي</span>
+                        <span class="skill-tag" data-ar="حل المشكلات" data-en="Problem Solving">حل المشكلات</span>
+                        <span class="skill-tag" data-ar="العمل الجماعي" data-en="Team Collaboration">العمل الجماعي</span>
+                        <span class="skill-tag" data-ar="التعلم المستمر" data-en="Continuous Learning">التعلم المستمر</span>
+                        <span class="skill-tag" data-ar="إدارة الوقت" data-en="Time Management">إدارة الوقت</span>
+                        <span class="skill-tag" data-ar="الاهتمام بالتفاصيل" data-en="Attention to Detail">الاهتمام بالتفاصيل</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- قسم الخدمات -->
-    <section id="services" class="services">
-        <div class="container">
-            <h2 data-aos="fade-up">خدماتي</h2>
-            <div class="services-grid">
-                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-                    <i class="fas fa-laptop-code"></i>
-                    <h3>تطوير المواقع</h3>
-                    <p>تصميم وتطوير مواقع احترافية متجاوبة مع جميع الأجهزة</p>
-                </div>
-                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
-                    <i class="fas fa-mobile-alt"></i>
-                    <h3>تطبيقات الموبايل</h3>
-                    <p>تطوير تطبيقات iOS وAndroid عالية الأداء</p>
-                </div>
-                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
-                    <i class="fas fa-server"></i>
-                    <h3>خدمات الباك إند</h3>
-                    <p>تطوير واجهات برمجية وقواعد بيانات متقدمة</p>
-                </div>
-                <div class="service-card" data-aos="fade-up" data-aos-delay="800">
-                    <i class="fas fa-search"></i>
-                    <h3>تحسين محركات البحث</h3>
-                    <p>تحسين ظهور المواقع في نتائج البحث</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-   
-
-
     <!-- قسم المشاريع -->
     <section id="projects" class="projects">
         <div class="container">
-            <h2>أحدث مشاريعي</h2>
-            <div class="projects-grid">
-                <div class="project-card" data-aos="fade-up">
-                    <div class="project-image">
-                        <img src="./images/mifos.png" alt="تطبيق المحفظة الإلكترونية مع Mifos">
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <a href="#" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    <span>معاينة المشروع</span>
-                                </a>
-                                <div class="project-brief">
-                                    <i class="fas fa-info-circle"></i>
-                                    <p>محفظة إلكترونية متكاملة مع نظام Mifos للخدمات المالية المفتوحة المصدر مع دعم للمعاملات المالية الآمنة والقروض الصغيرة</p>
-                                </div>
-                            </div>
+            <h2 data-ar="بعض مشاريعي" data-en="Some of My Projects">بعض مشاريعي</h2>
+            <div class="mockup-list">
+                <article class="project-card mockup-case" data-aos="fade-up">
+                    <div class="mockup-copy">
+                        <span class="mockup-kicker" dir="ltr">Easy Learn</span>
+                        <h3 data-ar="المنصة التعليمية" data-en="Educational Platform">المنصة التعليمية</h3>
+                        <p data-ar="منصة تعليمية واحدة تجمع تطبيق الطالب وتطبيق المعلم. الطالب يتصفح الدورات والمشاريع ويتابع المحتوى، والمعلم يدير الكورسات والمشاريع والدردشة من نفس المنظومة." data-en="One educational platform that combines the student app and the teacher app. Students browse courses and projects and follow the content, while teachers manage courses, projects, and chat from the same system.">منصة تعليمية واحدة تجمع تطبيق الطالب وتطبيق المعلم. الطالب يتصفح الدورات والمشاريع ويتابع المحتوى، والمعلم يدير الكورسات والمشاريع والدردشة من نفس المنظومة.</p>
+                        <div class="mockup-roles">
+                            <span data-ar="تطبيق الطالب" data-en="Student App">تطبيق الطالب</span>
+                            <span data-ar="تطبيق المعلم" data-en="Teacher App">تطبيق المعلم</span>
                         </div>
                     </div>
-                    <div class="project-info">
-                        <h3>المحفظة الإلكترونية المتكاملة</h3>
-                        <p>نظام محفظة إلكترونية متكامل مع Mifos للخدمات المالية الشاملة</p>
-                        <div class="project-tags">
-                            <span>Flutter</span>
-                            <span>Mifos</span>
-                            <span>Spring Boot</span>
-                            <span>PostgreSQL</span>
-                        </div>
+                    <div class="mockup-scene">
+                        <img src="./images/mockups/easy-learn-showcase.jpg" alt="موك اب المنصة التعليمية لتطبيقي الطالب والمعلم" data-ar-alt="موك اب المنصة التعليمية لتطبيقي الطالب والمعلم" data-en-alt="Mockup of the educational platform for the student and teacher apps">
                     </div>
-                </div>
+                </article>
 
-                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-image">
-                        <img src="./images/Learn App.png" alt="تطبيق تعليمي للطلاب">
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <a href="learn-app.html" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    <span>معاينة المشروع</span>
-                                </a>
-                                <div class="project-brief">
-                                    <i class="fas fa-info-circle"></i>
-                                    <p>منصة تعليمية متكاملة تدعم التعلم عن بعد</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>المنصة التعليمية للطلاب</h3>
-                        <p>تطبيق متكامل لإدارة العملية التعليمية للطلاب</p>
-                        <div class="project-tags">
-                            <span>Flutter</span>
-                            <span>Firebase</span>
-                            <span>UI/UX</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
-                    <div class="project-image">
-                        <img src="./images/Learn App.png" alt="تطبيق تعليمي للمعلم">
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <a href="learn-app-teacher.html" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    <span>معاينة المشروع</span>
-                                </a>
-                                <div class="project-brief">
-                                    <i class="fas fa-info-circle"></i>
-                                    <p>منصة تعليمية متكاملة للمعلمين مع نظام إدارة متطور</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>المنصة التعليمية للمعلم</h3>
-                        <p>منصة متكاملة لإدارة العملية التعليمية للمعلمين</p>
-                        <div class="project-tags">
-                            <span>Flutter</span>
-                            <span>Laravel</span>
-                            <span>MySQL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="project-image">
-                        <img src="./images/ToDo App.png" alt="تطبيق إدارة المهام">
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <a href="todo-app.html" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    <span>معاينة المشروع</span>
-                                </a>
-                                <div class="project-brief">
-                                    <i class="fas fa-info-circle"></i>
-                                    <p>نظام متكامل لإدارة وتنظيم المهام اليومية بكفاءة</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>إدارة المهام</h3>
-                        <p>تطبيق لإدارة وتنظيم المهام اليومية</p>
-                        <div class="project-tags">
-                            <span>Flutter</span>
-                            <span>SQLite</span>
-                            <span>State Management</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up" data-aos-delay="800">
-                    <div class="project-image">
-                        <img src="./images/note.png" alt="تطبيق ملاحظات">
-                        <!-- تطبيق الملاحظات -->
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <a href="note-app.html" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    <span>معاينة المشروع</span>
-                                </a>
-                                <div class="project-brief">
-                                    <i class="fas fa-info-circle"></i>
-                                    <p>نظام ذكي لتنظيم وإدارة الملاحظات الشخصية</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- تطبيق توصيل الطلبات -->
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <a href="food-app.html" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    <span>معاينة المشروع</span>
-                                </a>
-                                <div class="project-brief">
-                                    <i class="fas fa-info-circle"></i>
-                                    <p>منصة متكاملة لطلب وتوصيل الطعام مع تتبع مباشر</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- تطبيق العناية بالبشرة -->
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <a href="skin-app.html" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    <span>معاينة المشروع</span>
-                                </a>
-                                <div class="project-brief">
-                                    <i class="fas fa-info-circle"></i>
-                                    <p>منصة متخصصة في تحليل وتقديم العناية المثالية للبشرة</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>الملاحظات الذكية</h3>
-                        <p>تطبيق لحفظ وتنظيم الملاحظات الشخصية</p>
-                        <div class="project-tags">
-                            <span>Flutter</span>
-                            <span>Hive</span>
-                            <span>BLoC</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-image">
-                        <img src="./images/food.png" alt="تطبيق توصيل طلبات">
-                        <div class="project-overlay">
-                            <a href="food-app.html" class="project-link">عرض المشروع</a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>توصيل الطلبات</h3>
-                        <p>تطبيق لطلب وتوصيل الطعام</p>
-                        <div class="project-tags">
-                            <span>Flutter</span>
-                            <span>Laravel</span>
-                            <span>Google Maps</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
-                    <div class="project-image">
-                        <img src="./images/skin.jpg" alt="تطبيق العناية بالبشرة">
-                        <div class="project-overlay">
-                            <a href="skin-app.html" class="project-link">عرض المشروع</a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>العناية بالبشرة</h3>
-                        <p>تطبيق متخصص في العناية بالبشرة والجمال</p>
+                <article class="project-card mockup-case mockup-case-alt" data-aos="fade-up" data-aos-delay="150">
+                    <div class="mockup-copy">
+                        <span class="mockup-kicker" dir="ltr">Skin Care</span>
+                        <h3 data-ar="العناية بالبشرة" data-en="Skin Care">العناية بالبشرة</h3>
+                        <p data-ar="تطبيق متخصص في العناية بالبشرة والجمال. يعرض نصائح يومية ومنتجات العناية، ويدعم تسجيل الدخول والسلة وإتمام الشراء." data-en="An app specialized in skin care and beauty. It shows daily tips and care products, and supports login, cart, and checkout.">تطبيق متخصص في العناية بالبشرة والجمال. يعرض نصائح يومية ومنتجات العناية، ويدعم تسجيل الدخول والسلة وإتمام الشراء.</p>
                         <div class="project-tags">
                             <span>Flutter</span>
                             <span>Firebase</span>
                             <span>ML Kit</span>
                         </div>
                     </div>
-                </div>
+                    <div class="mockup-scene">
+                        <img src="./images/mockups/skin-care-showcase.jpg" alt="موك اب تطبيق العناية بالبشرة" data-ar-alt="موك اب تطبيق العناية بالبشرة" data-en-alt="Mockup of the Skin Care app">
+                    </div>
+                </article>
 
-                <div class="project-card" data-aos="fade-up">
-                    <div class="project-image">
-                        <img src="./images/api.png" alt="تطبيق اختبار API">
-                        <div class="project-overlay">
-                            <a href="api-app.html" class="project-link">عرض المشروع</a>
+                <article class="project-card mockup-case" data-aos="fade-up" data-aos-delay="200">
+                    <div class="mockup-copy">
+                        <span class="mockup-kicker" dir="ltr">United Plus</span>
+                        <h3 data-ar="يونايتد بلاس" data-en="United Plus">يونايتد بلاس</h3>
+                        <p data-ar="التطبيق الرسمي لشركة المتحدة للتأمين. يتيح إنجاز المعاملات التأمينية، واستعراض المنتجات والخدمات، ومتابعة الأخبار ومواقع فروع الشركة." data-en="The official app of United Insurance. It lets users complete insurance transactions, browse products and services, and follow company news and branch locations.">التطبيق الرسمي لشركة المتحدة للتأمين. يتيح إنجاز المعاملات التأمينية، واستعراض المنتجات والخدمات، ومتابعة الأخبار ومواقع فروع الشركة.</p>
+                        <div class="project-tags">
+                            <a class="play-store-link" href="https://play.google.com/store/apps/details?id=com.quada.uic" target="_blank" rel="noopener noreferrer" aria-label="فتح يونايتد بلاس في Google Play" data-ar-label="فتح يونايتد بلاس في Google Play" data-en-label="Open United Plus on Google Play">
+                                <i class="fab fa-google-play" aria-hidden="true"></i>
+                            </a>
                         </div>
                     </div>
-                    <div class="project-info">
-                        <h3>اختبار API</h3>
-                        <p>تطبيق لاختبار وتوثيق واجهات API</p>
+                    <div class="mockup-scene">
+                        <img src="./images/mockups/united-plus-showcase.jpg?v=untied1" alt="موك اب تطبيق يونايتد بلاس" data-ar-alt="موك اب تطبيق يونايتد بلاس" data-en-alt="Mockup of the United Plus app">
+                    </div>
+                </article>
+
+                <article class="project-card mockup-case mockup-case-alt" data-aos="fade-up" data-aos-delay="250">
+                    <div class="mockup-copy">
+                        <span class="mockup-kicker" dir="ltr">Twass</span>
+                        <h3 data-ar="توصّ" data-en="Twass">توصّ</h3>
+                        <p data-ar="تطبيق ذكي لإنشاء الخطابات الرسمية بسهولة وسرعة. يكتب المستخدم طلبه أو يسجله صوتياً، ثم يحوّله التطبيق إلى خطاب منظم وجاهز للإرسال، مع أدوات لصياغة الخطابات وإدارتها وإرسالها إلكترونياً." data-en="A smart app for creating official letters quickly and easily. Users type or voice-record a request, and the app turns it into a structured letter ready to send, with tools to draft, manage, and send letters electronically.">تطبيق ذكي لإنشاء الخطابات الرسمية بسهولة وسرعة. يكتب المستخدم طلبه أو يسجله صوتياً، ثم يحوّله التطبيق إلى خطاب منظم وجاهز للإرسال، مع أدوات لصياغة الخطابات وإدارتها وإرسالها إلكترونياً.</p>
+                        <div class="project-tags">
+                            <a class="app-store-link" href="https://apps.apple.com/sa/app/id6797905074" target="_blank" rel="noopener noreferrer" aria-label="فتح توصّ في App Store" data-ar-label="فتح توصّ في App Store" data-en-label="Open Twass on the App Store">
+                                <i class="fab fa-app-store" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="mockup-scene">
+                        <img src="./images/mockups/twass-showcase.jpg?v=twassbg2" alt="موك اب تطبيق توصّ" data-ar-alt="موك اب تطبيق توصّ" data-en-alt="Mockup of the Twass app">
+                    </div>
+                </article>
+
+                <article class="project-card mockup-case" data-aos="fade-up" data-aos-delay="300">
+                    <div class="mockup-copy">
+                        <span class="mockup-kicker" dir="ltr">Fitly Ai</span>
+                        <h3 data-ar="فتلي" data-en="Fitly Ai">فتلي</h3>
+                        <p data-ar="تطبيق ذكي لمعرفة مقاسات الجسم بسهولة باستخدام الذكاء الاصطناعي. يلتقط المستخدم صورة أو يختارها من الجهاز، فيحللها التطبيق ويعرض قياسات الجسم خلال ثوانٍ لاختيار المقاس المناسب بثقة." data-en="A smart app that uses AI to find body measurements easily. Users take a photo or choose one from the device, and the app analyzes it and shows body measurements in seconds so they can choose the right size with confidence.">تطبيق ذكي لمعرفة مقاسات الجسم بسهولة باستخدام الذكاء الاصطناعي. يلتقط المستخدم صورة أو يختارها من الجهاز، فيحللها التطبيق ويعرض قياسات الجسم خلال ثوانٍ لاختيار المقاس المناسب بثقة.</p>
+                        <div class="project-tags">
+                            <a class="app-store-link" href="https://apps.apple.com/sa/app/fitly-ai/id6797498282" target="_blank" rel="noopener noreferrer" aria-label="فتح فتلي في App Store" data-ar-label="فتح فتلي في App Store" data-en-label="Open Fitly Ai on the App Store">
+                                <i class="fab fa-app-store" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="mockup-scene">
+                        <img src="./images/mockups/fitly-showcase.jpg" alt="موك اب تطبيق فتلي" data-ar-alt="موك اب تطبيق فتلي" data-en-alt="Mockup of the Fitly Ai app">
+                    </div>
+                </article>
+
+                <article class="project-card mockup-case mockup-case-alt" data-aos="fade-up" data-aos-delay="350">
+                    <div class="mockup-copy">
+                        <span class="mockup-kicker" dir="ltr">Tejari Mobile+</span>
+                        <h3 data-ar="تجاري موبايل +" data-en="Tejari Mobile+">تجاري موبايل +</h3>
+                        <p data-ar="التطبيق الرسمي للبنك التجاري اليمني. يتيح للعملاء الدخول إلى الحسابات، واستعراض الأرصدة، والتحويلات المالية، وسداد الفواتير، ومتابعة الخدمات المصرفية من الجوال." data-en="The official mobile banking app of Yemen Commercial Bank. Customers can sign in to their accounts, view balances, make transfers, pay bills, and use banking services from the phone.">التطبيق الرسمي للبنك التجاري اليمني. يتيح للعملاء الدخول إلى الحسابات، واستعراض الأرصدة، والتحويلات المالية، وسداد الفواتير، ومتابعة الخدمات المصرفية من الجوال.</p>
+                        <div class="project-tags">
+                            <a class="app-store-link" href="https://apps.apple.com/sa/app/id6767268517" target="_blank" rel="noopener noreferrer" aria-label="فتح تجاري موبايل + في App Store" data-ar-label="فتح تجاري موبايل + في App Store" data-en-label="Open Tejari Mobile+ on the App Store">
+                                <i class="fab fa-app-store" aria-hidden="true"></i>
+                            </a>
+                            <a class="play-store-link" href="https://play.google.com/store/apps/details?id=bank.ycb.tejarione" target="_blank" rel="noopener noreferrer" aria-label="فتح تجاري موبايل + في Google Play" data-ar-label="فتح تجاري موبايل + في Google Play" data-en-label="Open Tejari Mobile+ on Google Play">
+                                <i class="fab fa-google-play" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="mockup-scene">
+                        <img src="./images/mockups/tejari-showcase.jpg?v=tejari1" alt="موك اب تطبيق تجاري موبايل +" data-ar-alt="موك اب تطبيق تجاري موبايل +" data-en-alt="Mockup of the Tejari Mobile+ app">
+                    </div>
+                </article>
+
+                <article class="project-card mockup-case" data-aos="fade-up" data-aos-delay="400">
+                    <div class="mockup-copy">
+                        <span class="mockup-kicker" dir="ltr">EduBridge</span>
+                        <h3 data-ar="إديو بريدج" data-en="EduBridge">إديو بريدج</h3>
+                        <p data-ar="تطبيق أكاديمي لأسئلة الطلاب وإجاباتهم. يطرح الطالب سؤالاً في تخصصه، ويتابع الإجابات، ويكتب إجابة لمساعدة زملائه، مع تمييز الإجابة المقبولة." data-en="An academic Q&amp;A app for students. Students ask questions in their major, follow the answers, write answers to help classmates, and highlight the accepted answer.">تطبيق أكاديمي لأسئلة الطلاب وإجاباتهم. يطرح الطالب سؤالاً في تخصصه، ويتابع الإجابات، ويكتب إجابة لمساعدة زملائه، مع تمييز الإجابة المقبولة.</p>
                         <div class="project-tags">
                             <span>Flutter</span>
-                            <span>RESTful API</span>
-                            <span>Dio</span>
                         </div>
                     </div>
-                </div>
+                    <div class="mockup-scene">
+                        <img src="./images/mockups/edubridge-showcase.jpg?v=edubridge1" alt="موك اب تطبيق إديو بريدج" data-ar-alt="موك اب تطبيق إديو بريدج" data-en-alt="Mockup of the EduBridge app">
+                    </div>
+                </article>
 
-                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-image">
-                        <img src="./images/NETWORK.jpg" alt="مشروع محاكاة شبكات">
-                        <div class="project-overlay">
-                            <a href="#" class="project-link">عرض المشروع</a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>محاكاة الشبكات</h3>
-                        <p>مشروع لمحاكاة وإدارة الشبكات</p>
-                        <div class="project-tags">
-                            <span>Cisco</span>
-                            <span>Networking</span>
-                            <span>Security</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
-                    <div class="project-image">
-                        <img src="./images/doctor.png" alt="تطبيق طبيبي">
-                        <div class="project-overlay">
-                            <a href="#" class="project-link">عرض المشروع</a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>طبيبي</h3>
-                        <p>تطبيق لحجز المواعيد الطبية وإدارة العيادات</p>
+                <article class="project-card mockup-case mockup-case-alt" data-aos="fade-up" data-aos-delay="450">
+                    <div class="mockup-copy">
+                        <span class="mockup-kicker" dir="ltr">Best Moment</span>
+                        <h3 data-ar="أفضل لحظة" data-en="Best Moment">أفضل لحظة</h3>
+                        <p data-ar="منصة لتخطيط الفعاليات والمناسبات. يسجّل العميل أو البائع حسابه، ويتصفح الخدمات أو يضيفها، ويتابع طلبات الحجز ويقبلها أو يرفضها من مكان واحد." data-en="An event-planning platform for occasions and services. Clients and sellers create an account, browse or add services, and manage booking requests from one place.">منصة لتخطيط الفعاليات والمناسبات. يسجّل العميل أو البائع حسابه، ويتصفح الخدمات أو يضيفها، ويتابع طلبات الحجز ويقبلها أو يرفضها من مكان واحد.</p>
                         <div class="project-tags">
                             <span>Flutter</span>
-                            <span>Laravel</span>
-                            <span>WebRTC</span>
                         </div>
                     </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up">
-                    <div class="project-image">
-                        <img src="./images/Figma.png" alt="تصاميم Figma">
-                        <div class="project-overlay">
-                            <a href="#" class="project-link">عرض المشروع</a>
-                        </div>
+                    <div class="mockup-scene">
+                        <img src="./images/mockups/best-moment-showcase.jpg?v=bestmoment1" alt="موك اب تطبيق أفضل لحظة" data-ar-alt="موك اب تطبيق أفضل لحظة" data-en-alt="Mockup of the Best Moment app">
                     </div>
-                    <div class="project-info">
-                        <h3>تصاميم Figma</h3>
-                        <p>مجموعة من تصاميم واجهات المستخدم</p>
-                        <div class="project-tags">
-                            <span>UI/UX</span>
-                            <span>Figma</span>
-                            <span>Prototyping</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-image">
-                        <img src="./images/doctor.png" alt="مشروع عيادة أسنان">
-                        <div class="project-overlay">
-                            <a href="#" class="project-link">عرض المشروع</a>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>عيادة الأسنان</h3>
-                        <p>نظام إدارة عيادة أسنان متكامل</p>
-                        <div class="project-tags">
-                            <span>C#</span>
-                            <span>SQL Server</span>
-                            <span>WinForms</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-image">
-                        <img src="./images/library.jpg" alt="موقع متجر إلكتروني">
-                        <div class="project-overlay">
-                            <div class="overlay-content">
-                                <a href="#" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i>
-                                    <span>معاينة المشروع</span>
-                                </a>
-                                <div class="project-brief">
-                                    <i class="fas fa-info-circle"></i>
-                                    <p>منصة تجارة إلكترونية متكاملة مع نظام إدارة متطور</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>موقع الكتروني ل مكتبة الكترونية</h3>
-                        <p>موقع الكتروني ل مكتبة الكترونية</p>
-                        <div class="project-tags">
-                            <span>bootstrap</span>
-                            <span>JavaScript</span>
-                            <span>MySQL</span>
-                        </div>
-                    </div>
-                </div>
-
-                
+                </article>
             </div>
         </div>
     </section>
@@ -585,17 +356,17 @@
     <section id="contact" class="contact">
         <div class="container">
             <div class="main-contact">
-                <p>للاستفسار والسؤال</p>
-                <h1>التواصل معي</h1>
+                <p data-ar="للاستفسار والسؤال" data-en="For inquiries and questions">للاستفسار والسؤال</p>
+                <h1 data-ar="التواصل معي" data-en="Contact Me">التواصل معي</h1>
             </div>
             <div class="contact-form">
                 <form id="contactForm" onsubmit="sendToWhatsApp(event)">
-                    <input type="text" id="name" placeholder="الاسم" required>
-                    <input type="email" id="email" placeholder="البريد الإلكتروني" required>
-                    <input type="text" id="address" placeholder="العنوان">
-                    <input type="tel" id="phone" placeholder="رقم التلفون">
-                    <textarea id="message" cols="30" rows="10" placeholder="اترك رسالتك" required></textarea>
-                    <button type="submit" class="submit-btn">إرسال عبر واتساب</button>
+                    <input type="text" id="name" placeholder="الاسم" data-ar-placeholder="الاسم" data-en-placeholder="Name" required>
+                    <input type="email" id="email" placeholder="البريد الإلكتروني" data-ar-placeholder="البريد الإلكتروني" data-en-placeholder="Email" required>
+                    <input type="text" id="address" placeholder="العنوان" data-ar-placeholder="العنوان" data-en-placeholder="Address">
+                    <input type="tel" id="phone" placeholder="رقم التلفون" data-ar-placeholder="رقم التلفون" data-en-placeholder="Phone number">
+                    <textarea id="message" cols="30" rows="10" placeholder="اترك رسالتك" data-ar-placeholder="اترك رسالتك" data-en-placeholder="Leave your message" required></textarea>
+                    <button type="submit" class="submit-btn" data-ar="إرسال عبر واتساب" data-en="Send via WhatsApp">إرسال عبر واتساب</button>
                 </form>
             </div>
         </div>
@@ -603,7 +374,7 @@
 
     <footer>
         <div class="container">
-            <p>جميع الحقوق محفوظة © 2023</p>
+            <p data-ar="جميع الحقوق محفوظة © 2023" data-en="All rights reserved © 2023">جميع الحقوق محفوظة © 2023</p>
         </div>
     </footer>
 
@@ -616,6 +387,115 @@
         });
     </script>
     <script src="script.js"></script>
+    <script>
+        (function initPortfolioLanguage() {
+            const langButtons = document.querySelectorAll('.lang-btn');
+            if (!langButtons.length) return;
+
+            const technicalTerms = [
+                'Flutter & Dart',
+                'RESTful APIs',
+                'Clean Architecture',
+                'Software Engineer',
+                'Google Play',
+                'App Store',
+                'Infrastructure',
+                'United Plus',
+                'Tejari Mobile+',
+                'Fitly Ai',
+                'Skin Care',
+                'Easy Learn',
+                'EduBridge',
+                'Best Moment',
+                'BackEnd',
+                'FinTech',
+                'DevOps',
+                'Firebase',
+                'Laravel',
+                'Flutter',
+                'MySQL',
+                'UI/UX',
+                'ML Kit',
+                'Twass',
+                'AI'
+            ];
+
+            function escapeHtml(text) {
+                return text
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;');
+            }
+
+            function isolateTechnicalTerms(element) {
+                let html = escapeHtml(element.textContent);
+                technicalTerms.forEach((term, index) => {
+                    const escapedTerm = escapeHtml(term);
+                    html = html.split(escapedTerm + '.').join('@@TERM' + index + 'DOT@@');
+                    html = html.split(escapedTerm).join('@@TERM' + index + '@@');
+                });
+                technicalTerms.forEach((term, index) => {
+                    const escapedTerm = escapeHtml(term);
+                    html = html.split('@@TERM' + index + 'DOT@@').join('<bdi dir="ltr">' + escapedTerm + '.</bdi>');
+                    html = html.split('@@TERM' + index + '@@').join('<bdi dir="ltr">' + escapedTerm + '</bdi>');
+                });
+                element.innerHTML = html;
+            }
+
+            function applyPortfolioLanguage(lang) {
+                const isEnglish = lang === 'en';
+                const root = document.documentElement;
+                root.setAttribute('lang', isEnglish ? 'en' : 'ar');
+                root.setAttribute('dir', isEnglish ? 'ltr' : 'rtl');
+
+                const title = document.querySelector('title');
+                if (title && title.dataset.ar && title.dataset.en) {
+                    document.title = isEnglish ? title.dataset.en : title.dataset.ar;
+                }
+
+                document.querySelectorAll('[data-ar][data-en]').forEach((element) => {
+                    if (element.tagName === 'TITLE') return;
+                    const value = isEnglish ? element.dataset.en : element.dataset.ar;
+                    element.textContent = value;
+                    element.setAttribute('dir', isEnglish ? 'ltr' : 'rtl');
+                    if (!isEnglish) {
+                        isolateTechnicalTerms(element);
+                    }
+                });
+
+                document.querySelectorAll('[data-ar-placeholder][data-en-placeholder]').forEach((element) => {
+                    element.setAttribute('placeholder', isEnglish ? element.dataset.enPlaceholder : element.dataset.arPlaceholder);
+                });
+
+                document.querySelectorAll('[data-ar-alt][data-en-alt]').forEach((element) => {
+                    element.setAttribute('alt', isEnglish ? element.dataset.enAlt : element.dataset.arAlt);
+                });
+
+                document.querySelectorAll('[data-ar-label][data-en-label]').forEach((element) => {
+                    element.setAttribute('aria-label', isEnglish ? element.dataset.enLabel : element.dataset.arLabel);
+                });
+
+                langButtons.forEach((button) => {
+                    button.classList.toggle('active', button.dataset.lang === lang);
+                });
+
+                localStorage.setItem('site-lang', lang);
+
+                const typing = document.querySelector('.typing-text');
+                if (typing && typeof window.restartTyping === 'function') {
+                    window.restartTyping(typing.textContent);
+                }
+            }
+
+            window.applyPortfolioLanguage = applyPortfolioLanguage;
+
+            langButtons.forEach((button) => {
+                button.addEventListener('click', () => applyPortfolioLanguage(button.dataset.lang));
+            });
+
+            applyPortfolioLanguage(localStorage.getItem('site-lang') || localStorage.getItem('skills-lang') || 'ar');
+        })();
+    </script>
 
     <style>
         .discover-btn {
@@ -688,13 +568,13 @@
             const phone = document.getElementById('phone').value;
             const message = document.getElementById('message').value;
 
-            // تنسيق الرسالة
-            let whatsappMessage = `*رسالة جديدة من الموقع*%0a%0a`;
-            whatsappMessage += `الاسم: ${name}%0a`;
-            whatsappMessage += `البريد الإلكتروني: ${email}%0a`;
-            if(address) whatsappMessage += `العنوان: ${address}%0a`;
-            if(phone) whatsappMessage += `رقم الهاتف: ${phone}%0a`;
-            whatsappMessage += `الرسالة: %0a${message}`;
+            const isEnglish = document.documentElement.lang === 'en';
+            let whatsappMessage = isEnglish ? `*New message from the website*%0a%0a` : `*رسالة جديدة من الموقع*%0a%0a`;
+            whatsappMessage += isEnglish ? `Name: ${name}%0a` : `الاسم: ${name}%0a`;
+            whatsappMessage += isEnglish ? `Email: ${email}%0a` : `البريد الإلكتروني: ${email}%0a`;
+            if(address) whatsappMessage += isEnglish ? `Address: ${address}%0a` : `العنوان: ${address}%0a`;
+            if(phone) whatsappMessage += isEnglish ? `Phone: ${phone}%0a` : `رقم الهاتف: ${phone}%0a`;
+            whatsappMessage += isEnglish ? `Message: %0a${message}` : `الرسالة: %0a${message}`;
 
             // فتح واتساب مع الرسالة المنسقة
             window.open(`https://wa.me/967771750533?text=${whatsappMessage}`, '_blank');
