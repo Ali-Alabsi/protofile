@@ -1,109 +1,64 @@
-// Navigation Menu Toggle
-const burger = document.querySelector('.burger');
+const navToggle = document.querySelector('.nav-toggle');
 const nav = document.querySelector('.nav-links');
 
-if (burger && nav) {
-    burger.addEventListener('click', () => {
-        nav.classList.toggle('nav-active');
-        burger.classList.toggle('toggle');
+function setMenuOpen(isOpen) {
+    if (!navToggle || !nav) return;
+    nav.classList.toggle('active', isOpen);
+    navToggle.classList.toggle('is-open', isOpen);
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    document.body.classList.toggle('nav-open', isOpen);
+}
+
+if (navToggle && nav) {
+    navToggle.addEventListener('click', () => {
+        setMenuOpen(!nav.classList.contains('active'));
+    });
+
+    nav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setMenuOpen(false));
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!nav.classList.contains('active')) return;
+        if (nav.contains(event.target) || navToggle.contains(event.target)) return;
+        setMenuOpen(false);
+    });
+
+    window.addEventListener('resize', () => {
+        if (window.innerWidth > 980) setMenuOpen(false);
     });
 }
 
-// Smooth Scrolling
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (!target) return;
         e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-        });
+        const navbar = document.querySelector('.navbar');
+        const offset = navbar ? navbar.offsetHeight + 8 : 0;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
     });
 });
 
-// Form Submission
-const form = document.querySelector('form');
-form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    // Add your form submission logic here
-    alert(document.documentElement.lang === 'en' ? 'Message sent successfully!' : 'تم إرسال الرسالة بنجاح!');
-    form.reset();
-});
+function currentTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+}
 
-// Scroll Animation
-window.addEventListener('scroll', () => {
+function updateNavbarTheme() {
     const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 100) {
-        navbar.style.background = '#1a252f';
-    } else {
-        navbar.style.background = '#2c3e50';
-    }
-});
+    if (!navbar) return;
 
-// Animate skill bars
-document.addEventListener('DOMContentLoaded', () => {
-    // Initialize AOS
-    AOS.init({
-        duration: 1000,
-        once: true
-    });
-    
-    // Skill bars animation
-    document.addEventListener('DOMContentLoaded', function() {
-        // تفعيل المهارات
-        const progressBars = document.querySelectorAll('.progress');
-        
-        function setProgress(progressBar) {
-            const progress = progressBar.getAttribute('data-progress');
-            progressBar.style.setProperty('--width', progress + '%');
-        }
-        
-        // تفعيل المهارات عند التمرير
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const progressBars = entry.target.querySelectorAll('.progress');
-                    progressBars.forEach(setProgress);
-                }
-            });
-        }, { threshold: 0.5 });
-        
-        // مراقبة أقسام المهارات
-        document.querySelectorAll('.skills-category').forEach(section => {
-            observer.observe(section);
-        });
-        
-        // تفعيل أولي للمهارات المرئية
-        progressBars.forEach(bar => {
-            if (isElementInViewport(bar)) {
-                setProgress(bar);
-            }
-        });
-    });
-});
-    
-    // Smooth scroll
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            document.querySelector(this.getAttribute('href')).scrollIntoView({
-                behavior: 'smooth'
-            });
-        });
-    });
-});
+    const light = currentTheme() === 'light';
+    const scrolled = window.scrollY > 100;
+    navbar.style.background = light
+        ? (scrolled ? 'rgba(255, 255, 255, 0.94)' : 'rgba(244, 247, 251, 0.9)')
+        : (scrolled ? 'rgba(10, 25, 47, 0.95)' : 'rgba(10, 25, 47, 0.85)');
+    navbar.style.backdropFilter = 'blur(10px)';
+}
 
-// Navbar scroll effect
-window.addEventListener('scroll', () => {
-    const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 100) {
-        navbar.style.background = 'rgba(42, 45, 62, 0.95)';
-        navbar.style.backdropFilter = 'blur(10px)';
-    } else {
-        navbar.style.background = 'transparent';
-        navbar.style.backdropFilter = 'none';
-    }
-});
+window.addEventListener('scroll', updateNavbarTheme);
 
-// Typing animation for hero text
 const textElement = document.querySelector('.typing-text');
 let typingTimer = null;
 
@@ -131,33 +86,71 @@ function restartTyping(nextText) {
 window.restartTyping = restartTyping;
 restartTyping(textElement ? textElement.textContent : '');
 
-// Theme Switcher
-document.addEventListener('DOMContentLoaded', () => {
-    const themeToggle = document.querySelector('.theme-toggle');
-    
-    if (themeToggle) {
-        const themeIcon = themeToggle.querySelector('i');
-        
-        // Check for saved theme preference
-        const savedTheme = localStorage.getItem('theme') || 'dark';
-        document.documentElement.setAttribute('data-theme', savedTheme);
-        updateThemeIcon(savedTheme, themeIcon);
-
-        themeToggle.addEventListener('click', () => {
-            const currentTheme = document.documentElement.getAttribute('data-theme');
-            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-            
-            document.documentElement.setAttribute('data-theme', newTheme);
-            localStorage.setItem('theme', newTheme);
-            updateThemeIcon(newTheme, themeIcon);
-        });
-    }
-});
-
 function updateThemeIcon(theme, icon) {
+    if (!icon) return;
     if (theme === 'light') {
         icon.classList.replace('fa-moon', 'fa-sun');
     } else {
         icon.classList.replace('fa-sun', 'fa-moon');
     }
 }
+
+function applyTheme(theme) {
+    const nextTheme = theme === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', nextTheme);
+    localStorage.setItem('theme', nextTheme);
+    updateThemeIcon(nextTheme, document.querySelector('.theme-toggle i'));
+    updateNavbarTheme();
+}
+
+function markMediaLoaded(img) {
+    const frame = img.closest('.profile-image, .mockup-scene');
+    if (frame) frame.classList.add('is-loaded');
+}
+
+function watchMediaFrames() {
+    document.querySelectorAll('.profile-image img, .mockup-scene img').forEach((img) => {
+        if (img.complete && img.naturalWidth > 0) {
+            markMediaLoaded(img);
+            return;
+        }
+        img.addEventListener('load', () => markMediaLoaded(img), { once: true });
+        img.addEventListener('error', () => markMediaLoaded(img), { once: true });
+    });
+}
+
+function hidePageLoader() {
+    const loader = document.getElementById('pageLoader');
+    if (!loader || loader.classList.contains('is-done')) return;
+    loader.classList.add('is-done');
+}
+
+function initPageLoader() {
+    const profile = document.querySelector('.profile-image img');
+    const finish = () => hidePageLoader();
+
+    if (!profile || (profile.complete && profile.naturalWidth > 0)) {
+        finish();
+        return;
+    }
+
+    profile.addEventListener('load', finish, { once: true });
+    profile.addEventListener('error', finish, { once: true });
+    window.addEventListener('load', finish, { once: true });
+    setTimeout(finish, 1800);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    applyTheme(savedTheme);
+
+    const themeToggle = document.querySelector('.theme-toggle');
+    if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+            applyTheme(currentTheme() === 'light' ? 'dark' : 'light');
+        });
+    }
+
+    watchMediaFrames();
+    initPageLoader();
+});
